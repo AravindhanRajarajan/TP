@@ -1,0 +1,14 @@
+{
+    "timestamp": "2025-12-26T14:24:59.819193",
+    "image": "elasto0.png",
+    "prediction": "INJURED",
+    "confidence": 0.9,
+    "threshold_used": 0.24,
+    "geometric_features": {
+        "geo_centroid_x": 0.49670801669856884,
+        "geo_centroid_y": 0.41848208903751594,
+        "geo_stiffness_var": 0.0019886819776131176,
+        "geo_z_mean": 0.9357968080886169,
+        "geo_entropy": 4.146908760070801
+    }
+}

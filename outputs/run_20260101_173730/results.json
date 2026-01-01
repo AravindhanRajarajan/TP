@@ -1,0 +1,21 @@
+{
+    "timestamp": "2026-01-01T17:37:31.117717",
+    "image": "elasto412.png",
+    "prediction": "INJURED",
+    "confidence": 0.95,
+    "threshold_used": 0.28,
+    "geometric_features": {
+        "geo_centroid_x": 0.5131396967211772,
+        "geo_centroid_y": 0.5336885212266684,
+        "geo_stiffness_var": 0.0008169981642054795,
+        "geo_z_mean": 0.561796735777633,
+        "geo_entropy": 4.786917686462402
+    },
+    "trigger_point_info": {
+        "center_x": 257,
+        "center_y": 291,
+        "box_size_px": 90,
+        "box_size_mm": 10.0,
+        "peak_deviation": 0.03988758847117424
+    }
+}

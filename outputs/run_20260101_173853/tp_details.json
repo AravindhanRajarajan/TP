@@ -1,0 +1,15 @@
+{
+    "detected": true,
+    "center_x": 257,
+    "center_y": 291,
+    "box_size_px": 90,
+    "box_size_mm": 10.0,
+    "mm_per_pixel_assumed": 0.11,
+    "peak_stiffness_deviation": 0.03988758847117424,
+    "bounding_box": {
+        "x1": 212,
+        "y1": 246,
+        "x2": 302,
+        "y2": 336
+    }
+}
